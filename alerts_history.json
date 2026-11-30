@@ -1,6 +1,12 @@
 {
-  "last_check": "2026-11-30T04:24:55.330002",
+  "last_check": "2026-11-30T15:57:55.227754",
   "alerts": [
+    {
+      "code": "4798",
+      "title": "Corte al tráfico Puente de los Peligros 1 diciembre 2026",
+      "line": null,
+      "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4798"
+    },
     {
       "code": "4763",
       "title": "Líneas 21 y 22. Tarifas en Municipio de Murcia",
