@@ -1,11 +1,17 @@
 {
-  "last_check": "2026-12-02T03:59:34.399455",
+  "last_check": "2026-12-03T03:38:44.655411",
   "alerts": [
     {
-      "code": "4798",
-      "title": "Corte al tráfico Puente de los Peligros 1 diciembre 2026",
-      "line": null,
-      "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4798"
+      "code": "4800",
+      "title": "Línea 11. Periodo de vacaciones de Navidad 2026",
+      "line": "11",
+      "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4800"
+    },
+    {
+      "code": "4802",
+      "title": "Línea 44 - Servicios directos UCAM. Periodo de vacaciones de Navidad 2026",
+      "line": "44",
+      "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4802"
     },
     {
       "code": "4763",
