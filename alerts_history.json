@@ -1,12 +1,6 @@
 {
-  "last_check": "2026-12-09T06:36:19.933836",
+  "last_check": "2026-12-09T22:05:43.890493",
   "alerts": [
-    {
-      "code": "4811",
-      "title": "Corte al tráfico en Murcia por inaguración Árbol Navidad 6 diciembre 2026",
-      "line": null,
-      "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4811"
-    },
     {
       "code": "4808",
       "title": "Línea 44. Nuevos servicios a partir 14 diciembre 2026",
