@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-21T08:26:23.471959",
+  "last_check": "2026-12-21T18:06:21.195581",
   "alerts": [
     {
       "code": "4812",
@@ -12,6 +12,12 @@
       "title": "Corte al tráfico en Murcia por desfile de Papa Noël 2026",
       "line": null,
       "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4813"
+    },
+    {
+      "code": "4815",
+      "title": "Corte al tráfico en Murcia por San Silvestre 31 diciembre 2026",
+      "line": null,
+      "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4815"
     },
     {
       "code": "4808",
