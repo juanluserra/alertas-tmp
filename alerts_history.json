@@ -1,17 +1,11 @@
 {
-  "last_check": "2026-12-30T11:34:38.332698",
+  "last_check": "2026-12-30T23:24:36.681301",
   "alerts": [
     {
       "code": "4812",
       "title": "Horario últimos servicios Nochebuena y Nochevieja 2026",
       "line": null,
       "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4812"
-    },
-    {
-      "code": "4813",
-      "title": "Corte al tráfico en Murcia por desfile de Papa Noël 2026",
-      "line": null,
-      "url": "https://tmpmurcia.es/Cuerpo.asp?codigo=4813"
     },
     {
       "code": "4815",
